@@ -54,3 +54,7 @@ dependencies {
 
     implementation(project(":pixelperfectdesign"))
 }
+
+tasks.named("preBuild") {
+    dependsOn(rootProject.tasks.named("startApi"))
+}
